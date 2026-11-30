@@ -4,7 +4,7 @@
 
 **A calm space where readers share the words that stayed with them.**
 
-<a href="https://midad-zcbt.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-Visit_MIDAD-c08a5b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo" /></a>
+<a href="https://i4zln.github.io/midad-farewell/"><img src="https://img.shields.io/badge/Farewell_Page-Visit-c08a5b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Farewell page" /></a>
 
 <img src="https://img.shields.io/badge/Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel 12" />
 <img src="https://img.shields.io/badge/PHP_8.3-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.3" />
@@ -15,7 +15,7 @@
 
 <br /><br />
 
-<a href="https://midad-zcbt.onrender.com"><img src="docs/screenshots/home.png" width="100%" alt="MIDAD home page" /></a>
+<a href="https://i4zln.github.io/midad-farewell/"><img src="https://raw.githubusercontent.com/I4zln/midad-farewell/main/screenshot.png" width="100%" alt="MIDAD farewell page" /></a>
 
 [English](#english) · [العربية](#arabic)
 
@@ -28,6 +28,10 @@
 MIDAD (مِداد, "ink") is a calm Arabic space for quotes and poetry. Anyone can read and search the library; members share the quotes that stayed with them, save what they love, comment, and follow readers with similar taste. The whole interface is Arabic and right-to-left, with light and dark themes, and works on phones and desktops.
 
 It is my individual final project for the Masar Al-Qimma camp at Tuwaiq Club (programming and development track), built end to end, from the database to the interface and deployment.
+
+## Farewell page
+
+MIDAD has completed its run and the live site is now closed. A [farewell page](https://i4zln.github.io/midad-farewell/) stays online with a thank-you note to everyone who wrote and read, the platform's numbers, and the members' leaderboard.
 
 ## Demo
 
@@ -116,7 +120,7 @@ php artisan test
 
 وهو مشروعي النهائي الفردي في معسكر مسار القمة بنادي طويق (مسار البرمجة والتطوير)، بنيته كاملًا من قاعدة البيانات إلى الواجهة والنشر.
 
-**جرّبه الآن:** [midad-zcbt.onrender.com](https://midad-zcbt.onrender.com)
+**صفحة الختام:** أدت المنصة مهمتها وأُغلق الموقع، وبقيت [صفحة الختام](https://i4zln.github.io/midad-farewell/) شاهدة عليها، فيها كلمة شكر وأرقام المنصة ولوحة الشرف.
 
 ## المزايا
 
