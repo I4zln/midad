@@ -15,7 +15,7 @@
 
 <br /><br />
 
-<a href="https://i4zln.github.io/midad-farewell/"><img src="https://raw.githubusercontent.com/I4zln/midad-farewell/main/screenshot.png?v=2" width="460" alt="MIDAD farewell page" /></a>
+<a href="https://i4zln.github.io/midad-farewell/"><img src="https://raw.githubusercontent.com/I4zln/midad-farewell/3e86cf2e32c49bff1f789db892d390a67dfde983/screenshot.png" width="460" alt="MIDAD farewell page" /></a>
 
 [English](#english) · [العربية](#arabic)
 
